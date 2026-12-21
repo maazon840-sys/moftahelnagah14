@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أكاديمية مفتاح النجاح لتنمية مهارات وتعليم الطفل</title>
+<style>
+:root{--green:#168b79;--green-dark:#116e61;--orange:#e99a36;--cream:#fffaf2;--red:#c0392b;--blue:#2563eb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:#333;line-height:1.8}
+button,input,select,textarea{font:inherit}
+button,.btn{cursor:pointer;border:0;border-radius:9px;padding:10px 16px;background:var(--green);color:white;text-decoration:none;display:inline-block;margin:4px}
+button:hover,.btn:hover{filter:brightness(.94)}
+button.secondary{background:#64748b}button.orange{background:var(--orange)}button.danger{background:var(--red)}button.blue{background:var(--blue)}
+input,select,textarea{width:100%;padding:11px;margin:6px 0 12px;border:1px solid #ccc;border-radius:8px;background:white}
+label{display:block;font-weight:bold;text-align:right}
+header{background:white;padding:15px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:0 2px 10px #ddd}
+.logo{width:85px;height:85px;object-fit:contain}
+header h1{color:var(--green);font-size:23px}header p{color:var(--orange)}
+nav{background:var(--green);padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;font-weight:bold;display:inline-block}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(135deg,#e1f5ed,#fff0d9)}
+.hero h2{font-size:clamp(25px,4vw,35px);color:var(--green-dark);margin-bottom:15px}
+.hero p{font-size:19px;margin-bottom:12px}
+section{padding:42px 7%;text-align:center}.title{color:var(--green);font-size:28px;margin-bottom:22px}
+.cards,.gallery{display:flex;justify-content:center;flex-wrap:wrap;gap:18px}
+.card,.panel{background:white;padding:22px;border-radius:14px;box-shadow:0 3px 12px #ddd}
+.card{width:220px}.card h3{color:var(--green)}
+.about{background:#e9f7f1}footer{background:var(--green-dark);color:white;text-align:center;padding:25px}
+.auth-box{max-width:430px;margin:30px auto;padding:24px;background:white;border:1px solid #ddd;border-radius:15px;text-align:center}
+.admin-wrap{max-width:1200px;margin:25px auto;padding:15px}
+.dashboard-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}
+.dashboard-grid button{min-height:78px;font-size:16px}
+.page{display:none;background:white;padding:22px;border-radius:14px;box-shadow:0 3px 12px #ddd;margin:18px 0}
+.page h2{color:var(--green);margin-bottom:12px}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.item{border:1px solid #ddd;background:#fff;padding:14px;margin:10px 0;border-radius:10px;text-align:right}
+.item p{overflow-wrap:anywhere}
+.message{margin:10px 0;color:var(--green-dark);font-weight:bold;white-space:pre-wrap}
+.muted{color:#666;font-size:14px}
+.hidden{display:none!important}
+@media(max-width:600px){header{justify-content:center;text-align:center;gap:10px}.hero{padding:40px 15px}.page{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>أكاديمية مفتاح النجاح</h1><p>لتنمية مهارات وتعليم الطفل بالحوامدية</p></div>
+  <img src="images/logo.png" class="logo" alt="شعار الأكاديمية">
+</header>
+<nav>
+  <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#programs">أقسامنا</a><a href="#gallery">معرض الصور</a><a href="#contact">تواصل معنا</a>
+</nav>
+<div class="hero" id="home">
+  <h2>أهلاً بكم في أكاديمية مفتاح النجاح 🌟</h2>
+  <p>تربية • تعليم • أمان</p><p>نتعلم بحب.. وننمو بأمان.. ونصنع النجاح.</p>
+  <a href="#programs" class="btn">اكتشف برامجنا</a><a href="#contact" class="btn orange">تواصل معنا</a>
+</div>
+<section class="about" id="about"><h2 class="title">من نحن؟</h2>
+<p>أكاديمية مفتاح النجاح لتنمية مهارات وتعليم الطفل بالحوامدية، نعمل على توفير بيئة آمنة ومحفزة تساعد أطفالنا على التعلم واكتشاف قدراتهم وتنمية مهاراتهم.</p></section>
+<section id="programs"><h2 class="title">أقسامنا التعليمية</h2><div class="cards">
+<div class="card"><h3>قسم البيبي 👶</h3><p>رعاية واهتمام وتنمية المهارات.</p></div>
+<div class="card"><h3>التمهيدي 🌸</h3><p>التأسيس والاستعداد للتعلم.</p></div>
+<div class="card"><h3>KG1 و KG2 📚</h3><p>تعليم وتأسيس ومهارات.</p></div>
+<div class="card"><h3>القسم الأزهري 🕌</h3><p>قرآن كريم وقيم وتعليم.</p></div>
+</div></section>
+<section id="gallery"><h2 class="title">من داخل أكاديمية مفتاح النجاح 📸</h2><p>صور أنشطة وأيام مميزة من داخل الأكاديمية.</p></section>
+<section id="contact" class="about"><h2 class="title">يسعدنا تواصلكم معنا ❤️</h2><p>أكاديمية مفتاح النجاح بالحوامدية</p><p>للاستفسار والتقديم والاشتراك</p><a href="https://wa.me/201100332654" class="btn">تواصل معنا عبر واتساب</a></section>
+<footer><h3>أكاديمية مفتاح النجاح</h3><p>تربية • تعليم • أمان</p><p>جميع الحقوق محفوظة © 2026</p></footer>
+
+<div id="admin-login" class="auth-box">
+  <h2>تسجيل دخول المدير</h2>
+  <input id="admin-email" type="email" placeholder="البريد الإلكتروني" autocomplete="username">
+  <input id="admin-password" type="password" placeholder="كلمة المرور" autocomplete="current-password">
+  <button onclick="adminLogin()">دخول المدير</button>
+  <button class="orange" onclick="forgotPassword()">نسيت كلمة المرور؟</button>
+  <p id="login-message" class="message"></p>
+  <button class="blue" onclick="showParentLogin()">دخول ولي الأمر</button>
+</div>
+<div id="reset-password" class="auth-box hidden">
+  <h2>تعيين كلمة مرور جديدة</h2>
+  <input id="new-password" type="password" placeholder="كلمة المرور الجديدة (8 أحرف على الأقل)">
+  <button onclick="saveNewPassword()">حفظ كلمة المرور</button>
+  <p id="reset-message" class="message"></p>
+</div>
+<div id="parent-login" class="auth-box hidden">
+  <h2>👨‍👩‍👧 بوابة ولي الأمر</h2>
+  <input id="parent-email" type="email" placeholder="البريد الإلكتروني" autocomplete="username">
+  <input id="parent-password" type="password" placeholder="كلمة المرور" autocomplete="current-password">
+  <button onclick="parentLogin()">دخول ولي الأمر</button>
+  <button class="secondary" onclick="parentForgotPassword()">نسيت كلمة المرور؟</button>
+  <button class="secondary" onclick="showAdminLogin()">العودة لدخول المدير</button>
+  <p id="parent-login-message" class="message"></p>
+</div>
+<div id="parent-portal" class="admin-wrap hidden">
+  <div class="panel"><h2>بوابة ولي الأمر ❤️</h2><p id="parent-welcome"></p><div id="parent-children"></div><button class="danger" onclick="logout()">تسجيل الخروج</button></div>
+</div>
+
+<div id="admin-dashboard" class="admin-wrap hidden">
+  <div class="panel">
+    <h2>لوحة إدارة أكاديمية مفتاح النجاح</h2>
+    <p>مرحبًا بك في لوحة الإدارة.</p>
+    <div class="dashboard-grid">
+      <button onclick="openChildren()">👶 إدارة الأطفال</button>
+      <button onclick="showPage('applications-page')">📝 استمارة تسجيل طفل</button>
+      <button onclick="openApplicationsList()">📋 متابعة طلبات التسجيل</button>
+      <button onclick="openParents()">👨‍👩‍👧 إدارة أولياء الأمور</button>
+     <button onclick="showPage('staff-page')">👩‍🏫 المدرسات والموظفون</button>
+      <button onclick="showComingSoon('التقارير اليومية والتعليمية')">📊 التقارير</button>
+      <button onclick="showComingSoon('الصور والفيديوهات')">📸 الصور والفيديوهات</button>
+      <button onclick="showComingSoon('الإشعارات')">🔔 الإشعارات</button>
+    </div>
+    <button class="danger" onclick="logout()">تسجيل الخروج</button>
+  </div>
+
+  <div id="children-page" class="page">
+    <h2>👶 إدارة الأطفال</h2><button class="secondary" onclick="backDashboard()">رجوع للوحة الإدارة</button>
+    <div class="form-grid">
+      <div><label>اسم الطفل</label><input id="child-name"></div>
+      <div><label>تاريخ الميلاد</label><input id="child-birth" type="date"></div>
+      <div><label>اسم الأب</label><input id="father-name"></div>
+      <div><label>اسم الأم</label><input id="mother-name"></div>
+      <div><label>رقم هاتف ولي الأمر</label><input id="parent-phone" type="tel"></div>
+      <div><label>بريد ولي الأمر</label><input id="child-parent-email" type="email"></div>
+      <div><label>القسم</label><select id="child-section"><option value="">اختر القسم</option><option>حضانة</option><option>عربي</option><option>أزهري</option><option>لغات</option><option>تجريبي</option></select></div>
+    </div>
+    <button onclick="saveChild()">حفظ بيانات الطفل</button><button class="secondary" onclick="clearChildForm()">تفريغ الحقول</button>
+    <p id="child-message" class="message"></p>
+    <hr><input id="children-search" placeholder="ابحث باسم الطفل أو رقم الهاتف" oninput="openChildren()">
+    <div id="children-list"></div>
+  </div>
+
+  <div id="applications-page" class="page">
+    <h2>📝 استمارة تسجيل طفل جديد</h2><button class="secondary" onclick="backDashboard()">رجوع للوحة الإدارة</button>
+    <form id="application-form">
+      <div class="form-grid">
+        <div><label>اسم الطفل</label><input id="app-child-name" required></div>
+        <div><label>تاريخ الميلاد</label><input id="app-birth-date" type="date" required></div>
+        <div><label>اسم الأب</label><input id="app-father-name" required></div>
+        <div><label>اسم الأم</label><input id="app-mother-name"></div>
+        <div><label>رقم هاتف ولي الأمر</label><input id="app-parent-phone" type="tel" required></div>
+        <div><label>البريد الإلكتروني لولي الأمر</label><input id="app-parent-email" type="email" required></div>
+        <div><label>المستوى الدراسي</label><select id="app-level" required><option value="">اختر المستوى</option><option>حضانة</option><option>تمهيدي</option><option>KG1</option><option>KG2</option></select></div>
+        <div><label>القسم المطلوب</label><select id="app-section" required><option value="">اختر القسم</option><option>حضانة</option><option>عربي</option><option>أزهري</option><option>لغات</option><option>تجريبي</option></select></div>
+      </div>
+      <button type="submit">إرسال استمارة التسجيل</button>
+    </form><p id="application-message" class="message"></p>
+  </div>
+
+  <div id="applications-list-page" class="page">
+    <h2>📋 متابعة طلبات التسجيل</h2><button class="secondary" onclick="backDashboard()">رجوع للوحة الإدارة</button>
+    <input id="applications-search" placeholder="ابحث باسم الطفل أو رقم الهاتف" oninput="openApplicationsList()">
+    <div id="applications-list"></div>
+  </div>
+ 
+<div id="parents-page" class="page">
+  <h2>👨‍👩‍👧 بيانات أولياء الأمور</h2>
+  <button class="secondary" onclick="backDashboard()">رجوع للوحة الإدارة</button>
+
+  <p class="muted">
+    إدارة بيانات أولياء الأمور وإنشاء حسابات دخول مستقلة لهم.
+  </p>
+
+  <h3>إنشاء حساب ولي أمر</h3>
+  <input
+    id="new-parent-email"
+    type="email"
+    placeholder="أدخل البريد الإلكتروني المسجل للولي"
+  >
+  <button onclick="createParentAccount()">
+    إنشاء الحساب وإرسال دعوة
+  </button>
+
+  <h3>البحث عن ولي أمر</h3>
+  <input
+    id="parents-search"
+    placeholder="ابحث بالبريد أو الهاتف أو اسم ولي الأمر"
+    oninput="openParents()"
+  >
+
+  <div id="parents-list"></div>
+</div>
+
+  v id="parents-list"></div>
+  </div>
+  <<div id="coming-page" class="page">
+  <h2 id="coming-title"></h2>
+  <p>هذه الوحدة لم تُربط بقاعدة البيانات بعد.</p>
+  <button class="secondary" onclick="backDashboard()">رجوع للوحة الإدارة</button>
+</div>
+
+<div id="staff-page" class="page">
+  <h2>👩‍🏫 إدارة المدرسات والموظفين</h2>
+
+  <button class="secondary" onclick="backDashboard()">رجوع للوحة الإدارة</button>
+
+  <h3>إضافة موظف جديد</h3>
+
+  <input id="staff-name" placeholder="اسم المدرسة أو الموظف">
+  <input id="staff-phone" placeholder="رقم الهاتف">
+  <input id="staff-email" type="email" placeholder="البريد الإلكتروني">
+
+  <select id="staff-role">
+    <option value="">اختر الوظيفة</option>
+    <option value="مدرسة">مدرسة</option>
+    <option value="مشرفة">مشرفة</option>
+    <option value="حضانة">مشرفة حضانة</option>
+    <option value="إدارية">إدارية</option>
+    <option value="عاملة">عاملة</option>
+    <option value="أخرى">أخرى</option>
+  </select>
+
+  <button onclick="addStaff()">حفظ الموظف</button>
+
+  <h3>قائمة المدرسات والموظفين</h3>
+  <div id="staff-list">اضغط تحميل لعرض الموظفين.</div>
+
+  <button class="secondary" onclick="loadStaff()">تحميل الموظفين</button>
+</div>>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+"use strict";
+const SUPABASE_URL = "https://rsoogwtgxrwhblmjvhdt.supabase.co";
+const SUPABASE_KEY = "sb_publishable_BnrY8n1FgwuYEXj-mJGMiA_D0hYn1-0";
+const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
+  auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+});
+let editingChildId = null;
+const $ = id => document.getElementById(id);
+const hide = id => { if ($(id)) $(id).classList.add("hidden"); };
+const show = id => { if ($(id)) $(id).classList.remove("hidden"); };
+function setMessage(id, text){ if($(id)) $(id).textContent = text; }
+function showAdminLogin(){["parent-login","parent-portal","admin-dashboard","reset-password"].forEach(hide);show("admin-login");}
+function showParentLogin(){hide("admin-login");show("parent-login");}
+function backDashboard(){document.querySelectorAll("#admin-dashboard .page").forEach(p=>p.style.display="none");show("admin-dashboard");}
+function showPage(id){document.querySelectorAll("#admin-dashboard .page").forEach(p=>p.style.display="none");hide("admin-dashboard");show("admin-dashboard");$(id).style.display="block";}
+function showComingSoon(title){showPage("coming-page");$("coming-title").textContent=title;}
+async function adminLogin(){
+  const email=$("admin-email").value.trim(), password=$("admin-password").value;
+  setMessage("login-message","جاري تسجيل الدخول...");
+  const {error}=await db.auth.signInWithPassword({email,password});
+  if(error){setMessage("login-message","خطأ في الدخول: "+error.message);return;}
+  const {data:isAdmin,error:adminError}=await db.rpc("is_admin");
+  if(adminError){setMessage("login-message","تم تسجيل الدخول لكن تعذر التحقق من صلاحية المدير: "+adminError.message);return;}
+  if(isAdmin!==true){setMessage("login-message","هذا الحساب ليس لديه صلاحية المدير.");return;}
+  hide("admin-login");show("admin-dashboard");setMessage("login-message","");
+}
+async function forgotPassword(){
+  const email=$("admin-email").value.trim();
+  if(!email){setMessage("login-message","اكتب البريد الإلكتروني أولًا.");return;}
+  setMessage("login-message","جاري إرسال رابط الاستعادة...");
+  const {error}=await db.auth.resetPasswordForEmail(email,{redirectTo:window.location.origin+window.location.pathname});
+  setMessage("login-message",error?"تعذر الإرسال: "+error.message:"تم إرسال رابط استعادة كلمة المرور إلى بريدك الإلكتروني.");
+}
+async function saveNewPassword(){
+  const password=$("new-password").value;
+  if(password.length<8){setMessage("reset-message","كلمة المرور يجب أن تكون 8 أحرف على الأقل.");return;}
+  const {error}=await db.auth.updateUser({password});
+  if(error){setMessage("reset-message","تعذر تغيير كلمة المرور: "+error.message);return;}
+  setMessage("reset-message","تم تغيير كلمة المرور بنجاح. يمكنك تسجيل الدخول الآن.");
+}
+async function parentLogin(){
+  const email=$("parent-email").value.trim(),password=$("parent-password").value;
+  if(!email||!password){setMessage("parent-login-message","اكتب البريد الإلكتروني وكلمة المرور.");return;}
+  setMessage("parent-login-message","جاري تسجيل الدخول...");
+  const {error}=await db.auth.signInWithPassword({email,password});
+  if(error){setMessage("parent-login-message","تعذر تسجيل الدخول: "+error.message);return;}
+  const {error:linkError}=await db.rpc("link_parent_to_child");
+  if(linkError){setMessage("parent-login-message","تم الدخول لكن تعذر ربط بيانات الطفل: "+linkError.message);return;}
+const { data: { user }, error: userError } = await db.auth.getUser();
+
+if (userError || !user) {
+  setMessage("parent-login-message", "تعذر التحقق من حساب ولي الأمر.");
+  return;
+}
+
+const { data: children, error: childrenError } = await db
+  .from("children")
+  .select("*")
+  .eq("parent_user_id", user.id);
+  if(childrenError){setMessage("parent-login-message","تعذر تحميل بيانات الطفل: "+childrenError.message);return;}
+  if(!children||!children.length){setMessage("parent-login-message","لم نجد طفلًا مرتبطًا بهذا الحساب. راجع إدارة الأكاديمية.");return;}
+  hide("parent-login");show("parent-portal");
+  $("parent-welcome").textContent="مرحبًا بك ❤️";
+  $("parent-children").replaceChildren();
+  children.forEach(child=>{
+    const box=document.createElement("div");box.className="item";
+    const name=document.createElement("h3");name.textContent=child.full_name||"";
+    const info=document.createElement("p");info.textContent="القسم: "+(child.section||"—")+" | تاريخ الميلاد: "+(child.birth_date||"—");
+    box.append(name,info);$("parent-children").append(box);
+  });
+}
+async function parentForgotPassword() {
+  const email = $("parent-email").value.trim();
+
+  if (!email) {
+    setMessage("parent-login-message", "اكتب البريد الإلكتروني أولاً.");
+    return;
+  }
+
+  setMessage("parent-login-message", "جاري إرسال رابط تعيين كلمة المرور...");
+
+  const { error } = await db.auth.resetPasswordForEmail(email, {
+    redirectTo: window.location.origin + window.location.pathname
+  });
+
+  if (error) {
+    setMessage("parent-login-message", "تعذر إرسال الرابط: " + error.message);
+    return;
+  }
+
+  setMessage(
+    "parent-login-message",
+    "تم إرسال رابط تعيين كلمة المرور إلى بريدك الإلكتروني. راجع صندوق الوارد والرسائل غير المرغوب فيها."
+  );
+}
+async function logout(){await db.auth.signOut();editingChildId=null;document.querySelectorAll("#admin-dashboard .page").forEach(p=>p.style.display="none");hide("admin-dashboard");hide("parent-portal");showAdminLogin();}
+function openChildren(){showPage("children-page");loadChildren();}
+async function loadChildren(){
+  const list=$("children-list");list.textContent="جاري تحميل بيانات الأطفال...";
+  const search=$("children-search").value.trim();
+  let query=db.from("children").select("*");
+  if(search)query=query.or(`full_name.ilike.%${search}%,parent_phone.ilike.%${search}%`);
+  const {data,error}=await query.order("created_at",{ascending:false});
+  if(error){list.textContent="خطأ في تحميل الأطفال: "+error.message;return;}
+  list.replaceChildren();
+  if(!data||!data.length){list.textContent="لا يوجد أطفال مطابقون للبحث.";return;}
+  data.forEach(child=>{
+    const box=document.createElement("div");box.className="item";
+    const title=document.createElement("h3");title.textContent=child.full_name||"بدون اسم";
+    const details=document.createElement("p");details.textContent=`الأب: ${child.father_name||"—"} | الأم: ${child.mother_name||"—"} | الهاتف: ${child.parent_phone||"—"} | القسم: ${child.section||"—"} | البريد: ${child.parent_email||"—"}`;
+    const edit=document.createElement("button");edit.textContent="✏️ تعديل";edit.onclick=()=>editChild(child.id);
+    const del=document.createElement("button");del.className="danger";del.textContent="🗑️ حذف";del.onclick=()=>deleteChild(child.id);
+    box.append(title,details,edit,del);list.append(box);
+  });
+}
+async function saveChild(){
+  const message=$("child-message");
+  const child={full_name:$("child-name").value.trim(),birth_date:$("child-birth").value,father_name:$("father-name").value.trim(),mother_name:$("mother-name").value.trim(),parent_phone:$("parent-phone").value.trim(),parent_email:$("child-parent-email").value.trim()||null,section:$("child-section").value};
+  if(!child.full_name||!child.birth_date||!child.section){message.textContent="أدخل اسم الطفل وتاريخ الميلاد والقسم.";return;}
+  const {data:userData}=await db.auth.getUser();if(!userData.user){message.textContent="يجب تسجيل دخول المدير أولًا.";return;}
+  let result=editingChildId?await db.from("children").update(child).eq("id",editingChildId):await db.from("children").insert([child]);
+  if(result.error){message.textContent="تعذر حفظ الطفل: "+result.error.message;return;}
+  message.textContent="تم حفظ بيانات الطفل بنجاح ❤️";clearChildForm(false);await loadChildren();
+}
+function clearChildForm(clearMessage=true){editingChildId=null;["child-name","child-birth","father-name","mother-name","parent-phone","child-parent-email"].forEach(id=>$(id).value="");$("child-section").value="";if(clearMessage)setMessage("child-message","");}
+async function editChild(id){
+  const {data,error}=await db.from("children").select("*").eq("id",id).single();
+  if(error){alert("تعذر تحميل بيانات الطفل: "+error.message);return;}
+  editingChildId=id;
+  $("child-name").value=data.full_name||"";$("child-birth").value=data.birth_date||"";
+  $("father-name").value=data.father_name||"";$("mother-name").value=data.mother_name||"";
+  $("parent-phone").value=data.parent_phone||"";$("child-parent-email").value=data.parent_email||"";
+  $("child-section").value=data.section||"";setMessage("child-message","أنت الآن تعدّل بيانات الطفل ✏️");$("child-name").focus();
+}
+async function deleteChild(id){
+  if(!confirm("هل أنت متأكد من حذف بيانات هذا الطفل؟"))return;
+  const {error}=await db.from("children").delete().eq("id",id);
+  if(error){alert("تعذر حذف الطفل: "+error.message);return;}
+  alert("تم حذف بيانات الطفل.");await loadChildren();
+}
+function openApplicationsList(){showPage("applications-list-page");loadApplications();}
+async function loadApplications(){
+  const list=$("applications-list");list.textContent="جاري تحميل الاستمارات...";
+  const search=$("applications-search").value.trim().toLowerCase();
+  const {data,error}=await db.from("applications").select("*").order("created_at",{ascending:false});
+  if(error){list.textContent="تعذر تحميل الاستمارات: "+error.message;return;}
+  const filtered=(data||[]).filter(a=>(a.child_name||"").toLowerCase().includes(search)||(a.parent_phone||"").includes(search));
+  list.replaceChildren();
+  if(!filtered.length){list.textContent="لا توجد استمارات مطابقة.";return;}
+  filtered.forEach(app=>{
+    const card=document.createElement("div");card.className="item";
+    const details=document.createElement("p");details.textContent=`الطفل: ${app.child_name||""} | الميلاد: ${app.birth_date||""} | الأب: ${app.father_name||""} | الأم: ${app.mother_name||""} | الهاتف: ${app.parent_phone||""} | البريد: ${app.parent_email||""} | المستوى: ${app.level||""} | القسم: ${app.section||""} | الحالة: ${app.application_status||"جديد"}`;
+    const view=document.createElement("button");view.className="secondary";view.textContent="عرض البيانات";view.onclick=()=>alert(details.textContent);
+    const review=document.createElement("button");review.textContent="قيد المراجعة";review.onclick=()=>updateApplicationStatus(app.id,"قيد المراجعة");
+    const accept=document.createElement("button");accept.textContent="قبول الطلب";accept.onclick=()=>updateApplicationStatus(app.id,"مقبول");
+    const reject=document.createElement("button");reject.className="danger";reject.textContent="رفض الطلب";reject.onclick=()=>updateApplicationStatus(app.id,"مرفوض");
+    card.append(details,view,review,accept,reject);list.append(card);
+  });
+}
+async function updateApplicationStatus(id,status){
+  let childMessage="";
+  if(status==="مقبول"){
+    const {data:app,error:fetchError}=await db.from("applications").select("*").eq("id",id).single();
+    if(fetchError){alert("تعذر قراءة بيانات الاستمارة: "+fetchError.message);return;}
+    const {data:existing,error:checkError}=await db.from("children").select("id").eq("full_name",app.child_name).eq("parent_phone",app.parent_phone).limit(1);
+    if(checkError){alert("تعذر التحقق من تسجيل الطفل: "+checkError.message);return;}
+    if(existing&&existing.length){
+      const {error}=await db.from("children").update({parent_email:app.parent_email}).eq("id",existing[0].id);
+      if(error){alert("تعذر تحديث بريد ولي الأمر: "+error.message);return;}
+      childMessage="الطفل مسجل بالفعل وتم تحديث بريد ولي الأمر.";
+    }else{
+      const {error}=await db.from("children").insert([{full_name:app.child_name,birth_date:app.birth_date,father_name:app.father_name,mother_name:app.mother_name,parent_phone:app.parent_phone,parent_email:app.parent_email,section:app.section}]);
+      if(error){alert("تعذر إضافة الطفل: "+error.message);return;}
+      childMessage="تمت إضافة الطفل إلى إدارة الأطفال بنجاح ❤️";
+    }
+  }
+  const {error}=await db.from("applications").update({application_status:status}).eq("id",id);
+  if(error){alert("تعذر تحديث حالة الطلب: "+error.message);return;}
+  alert("تم تحديث حالة الطلب إلى: "+status+(childMessage?"\n"+childMessage:""));await loadApplications();
+}
+document.addEventListener("DOMContentLoaded",()=>{
+  $("application-form").addEventListener("submit",async e=>{
+    e.preventDefault();setMessage("application-message","جاري إرسال الاستمارة...");
+    const application={child_name:$("app-child-name").value.trim(),birth_date:$("app-birth-date").value,level:$("app-level").value,father_name:$("app-father-name").value.trim(),mother_name:$("app-mother-name").value.trim(),parent_phone:$("app-parent-phone").value.trim(),parent_email:$("app-parent-email").value.trim(),section:$("app-section").value};
+    const {error}=await db.from("applications").insert([application]);
+    if(error){setMessage("application-message","تعذر إرسال الاستمارة: "+error.message);return;}
+    setMessage("application-message","تم إرسال استمارة التسجيل بنجاح ❤️");e.target.reset();
+  });
+  const params=new URLSearchParams(location.hash.slice(1));
+  if(params.get("type")==="recovery"||new URLSearchParams(location.search).has("code")){
+    hide("admin-login");show("reset-password");
+  }
+});
+async function openParents(){
+  showPage("parents-page");const list=$("parents-list");list.textContent="جاري تحميل البيانات...";
+  const {data,error}=await db.from("children").select("full_name,father_name,mother_name,parent_phone,parent_email,section");
+  if(error){list.textContent="تعذر تحميل بيانات أولياء الأمور: "+error.message;return;}
+  const term=$("parents-search").value.trim().toLowerCase();
+  const rows=(data||[]).filter(x=>[x.full_name,x.father_name,x.mother_name,x.parent_phone,x.parent_email].some(v=>(v||"").toLowerCase().includes(term)));
+  list.replaceChildren();if(!rows.length){list.textContent="لا توجد بيانات مطابقة.";return;}
+  rows.forEach(x=>{const box=document.createElement("div");box.className="item";const p=document.createElement("p");p.textContent=`الطفل: ${x.full_name||"—"} | الأب: ${x.father_name||"—"} | الأم: ${x.mother_name||"—"} | الهاتف: ${x.parent_phone||"—"} | البريد: ${x.parent_email||"—"} | القسم: ${x.section||"—"}`;box.append(p);list.append(box);});
+}
+async function createParentAccount() {
+  const input = $("new-parent-email");
+  const email = input.value.trim().toLowerCase();
+
+  if (!email || !email.includes("@")) {
+    alert("من فضلك أدخل بريدًا إلكترونيًا صحيحًا.");
+    return;
+  }
+
+  if (!confirm("هل تريد إنشاء حساب لهذا البريد وإرسال دعوة التسجيل؟")) {
+    return;
+  }
+
+  alert("جاري إنشاء حساب ولي الأمر...");
+
+  const { data, error } = await db.functions.invoke(
+    "create-parent-account",
+    {
+      body: { email: email }
+    }
+  );
+
+  if (error) {
+    let message = error.message;
+
+    try {
+      if (error.context) {
+        const result = await error.context.json();
+        if (result.message) message = result.message;
+      }
+    } catch (e) {}
+
+    alert("تعذر إنشاء الحساب: " + message);
+    return;
+  }
+
+  if (!data || !data.success) {
+    alert("تعذر إنشاء الحساب: " + (data?.message || "خطأ غير معروف"));
+    return;
+  }
+
+  alert(
+    data.message +
+    "\nالأطفال المرتبطون بالحساب:\n" +
+    (data.children || []).join("\n")
+  );
+
+  input.value = "";
+  openParents();
+}
+db.auth.onAuthStateChange((event, session) => {
+  if (event === "PASSWORD_RECOVERY") {
+    hide("admin-login");
+    hide("parent-login");
+    hide("admin-dashboard");
+    hide("parent-portal");
+    show("reset-password");
+  }
+});
+async function addStaff(){
+  const full_name=$("staff-name").value.trim();
+  const phone=$("staff-phone").value.trim();
+  const email=$("staff-email").value.trim();
+  const role=$("staff-role").value;
+
+  if(!full_name||!role){
+    alert("اكتب اسم الموظف واختر الوظيفة.");
+    return;
+  }
+
+  const {error}=await db.from("staff_members").insert([{
+    full_name,
+    phone,
+    email,
+    role
+  }]);
+
+  if(error){
+    alert("تعذر حفظ الموظف: "+error.message);
+    return;
+  }
+
+  alert("تم حفظ بيانات الموظف بنجاح.");
+  $("staff-name").value="";
+  $("staff-phone").value="";
+  $("staff-email").value="";
+  $("staff-role").value="";
+
+  await loadStaff();
+}
+
+async function loadStaff(){
+  const list=$("staff-list");
+  list.textContent="جاري تحميل الموظفين...";
+
+  const {data,error}=await db
+    .from("staff_members")
+    .select("*")
+    .order("created_at",{ascending:false});
+
+  if(error){
+    list.textContent="تعذر تحميل الموظفين: "+error.message;
+    return;
+  }
+
+  list.replaceChildren();
+
+  if(!data||!data.length){
+    list.textContent="لا يوجد موظفون مسجلون حتى الآن.";
+    return;
+  }
+
+  data.forEach(staff=>{
+  const box=document.createElement("div");
+  box.className="item";
+
+  const p=document.createElement("p");
+  p.textContent=
+    `الاسم: ${staff.full_name} | الوظيفة: ${staff.role} | الهاتف: ${staff.phone||"—"} | البريد: ${staff.email||"—"}`;
+
+  const editBtn=document.createElement("button");
+  editBtn.textContent="تعديل";
+  editBtn.onclick=()=>editStaff(staff);
+
+  const deleteBtn=document.createElement("button");
+  deleteBtn.textContent="حذف";
+  deleteBtn.className="secondary";
+  deleteBtn.onclick=()=>deleteStaff(staff.id);
+
+  box.append(p,editBtn,deleteBtn);
+  list.append(box);
+});
+}
+async function editStaff(staff){
+  const full_name=prompt("اسم الموظف:",staff.full_name);
+  if(full_name===null)return;
+
+  const phone=prompt("رقم الهاتف:",staff.phone||"");
+  if(phone===null)return;
+
+  const email=prompt("البريد الإلكتروني:",staff.email||"");
+  if(email===null)return;
+
+  const role=prompt("الوظيفة:",staff.role);
+  if(role===null)return;
+
+  if(!full_name.trim()||!role.trim()){
+    alert("الاسم والوظيفة مطلوبان.");
+    return;
+  }
+
+  const {error}=await db
+    .from("staff_members")
+    .update({
+      full_name:full_name.trim(),
+      phone:phone.trim(),
+      email:email.trim(),
+      role:role.trim()
+    })
+    .eq("id",staff.id);
+
+  if(error){
+    alert("تعذر تعديل الموظف: "+error.message);
+    return;
+  }
+
+  alert("تم تعديل بيانات الموظف بنجاح.");
+  await loadStaff();
+}
+
+async function deleteStaff(id){
+  if(!confirm("هل أنت متأكد من حذف هذا الموظف؟"))return;
+
+  const {error}=await db
+    .from("staff_members")
+    .delete()
+    .eq("id",id);
+
+  if(error){
+    alert("تعذر حذف الموظف: "+error.message);
+    return;
+  }
+
+  alert("تم حذف الموظف بنجاح.");
+  await loadStaff();
+}
+</script>
+</body>
+</html>
